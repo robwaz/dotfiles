@@ -11,6 +11,9 @@ export DOCKER_BUILDKIT=1
 # Rust
 export PATH="${HOME}/.cargo/bin:${PATH}"
 
+# Erlang
+export ERL_AFLAGS="-kernel shell_history enabled"
+
 if [[ ${MAC} == 1 ]]; then
   export PATH="/opt/homebrew/bin:${PATH}"
   export PATH="/opt/homebrew/Cellar/coreutils/9.4/libexec/gnubin:${PATH}"
