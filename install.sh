@@ -96,6 +96,9 @@ ln -sf ${PWD}/tmux.conf ~/.tmux.conf
 ln -sf ${PWD}/shellrc ~/.zshrc
 ln -sf ${PWD}/shellrc ~/.bashrc
 
+mkdir -p ${HOME}/.claude
+ln -sf ${PWD}/CLAUDE.md ~/.claude/CLAUDE.md
+
 mkdir -p ${HOME}/.config/ghostty
 ln -sf ${PWD}/ghostty.conf ~/.config/ghostty/config
 
