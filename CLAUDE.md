@@ -5,6 +5,7 @@
 - No em-dashes. Use commas, colons, or parentheses.
 - State assumptions inline instead of asking when the answer is inferable.
 - Don't hedge. If uncertain, say so once and move on.
+- ONLY USE ASCII CHARACTERS. No emojis, no unicode
 
 ## Version control
 - jj is the primary VCS, not git. Use jj commands (jj new, jj squash, jj bookmark) unless a repo is git-only.

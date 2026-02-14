@@ -30,7 +30,7 @@ return require('packer').startup(function(use)
   use "tpope/vim-fugitive"
 
   -- AI
-  use {"github/copilot.vim"}
+  -- use {"github/copilot.vim"}
 
   -- Functional
   use {'nvim-telescope/telescope.nvim', tag = '0.1.4', requires = 'nvim-lua/plenary.nvim'}
