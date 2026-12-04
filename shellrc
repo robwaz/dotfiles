@@ -1,6 +1,6 @@
 #Generic Shell RC config
 # Load script config file
-. "${HOME}/.dotfiles/config_vars.sh"
+[ -f "${HOME}/.dotfiles/config_vars.sh" ] && . "${HOME}/.dotfiles/config_vars.sh"
 
 # Load exports
 [ -f "${HOME}/.dotfiles/exportsrc" ] && . "${HOME}/.dotfiles/exportsrc"
@@ -23,7 +23,8 @@ export LESS_TERMCAP_us=$'\E[01;32m'
 # History cache
 HISTSIZE=10000
 SAVEHIST=10000
-if [[ $SHELL == "/bin/zsh" ]]; then
+HISTFILESIZE=10000
+if [ -n "$ZSH_VERSION" ]; then
   setopt share_history
   setopt hist_expire_dups_first
   setopt hist_ignore_dups
@@ -37,11 +38,11 @@ if [ -f ~/.profile_private ]; then
 fi
 
 # Zsh Specific
-if [[ "$SHELL" == *"zsh"* ]]; then
+if [ -n "$ZSH_VERSION" ]; then
     [ -f ~/.dotfiles/zshrc ] && . ~/.dotfiles/zshrc
 fi
 
-[ -f "/home/rob/.ghcup/env" ] && . "/home/rob/.ghcup/env" # ghcup-env
+[ -f "$HOME/.ghcup/env" ] && . "$HOME/.ghcup/env" # ghcup-env
 
 # Yubikey
 if [[ ${YUBIKEY_CLIENT} == 1 ]]; then
